@@ -1,2 +1,23 @@
 # Data_Analysis-on-Diwali_Sales
-Tools : numpy, pandas, seaborn, matplotlib • Build an interactive dashboard to analyze customer purchase behavior by gender, age, group and state. • Displayed KPIs such as total revenue, orders and unique customers real time filtering. • Visualized revenue by product category and gender distribution using dynamic charts.
+Project Overview : 
+This project is an interactive data analytics dashboard built using Python to analyze customer purchase behavior across multiple dimensions such as gender, age group, and state. The dashboard helps in understanding customer trends and supports data-driven business decisions.
+
+Tools & Technologies Used :
+NumPy – Numerical computations
+Pandas – Data cleaning, manipulation, and analysis
+Matplotlib – Data visualization
+Seaborn – Advanced statistical visualizations
+
+Key Features
+Interactive Dashboard to explore customer purchase behavior
+
+Real-time filtering based on:
+Gender
+Age group
+State
+
+Key Performance Indicators (KPIs) displayed dynamically:
+Total Revenue
+Total Orders
+Unique Customers
+
